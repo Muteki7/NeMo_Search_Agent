@@ -17,6 +17,7 @@ Held-out questions: 126, greedy decoding, BGE-M3 retriever with the top 2 chunks
 | Run 3 (BGE-M3 retriever, semantic credit, de-duplicated data) | 0.558 ± 0.038 |
 
 - **Training works.** The reward rises from 0.16 to 0.56 (+0.397 ± 0.041, paired on the same questions).
+- **Training is short.** Run 3 took about 75 minutes for 200 steps on a single RTX 5090 Laptop GPU (24 GB), measured from the file times of the run folder. The step-100 checkpoint, after about 46 minutes, scored 0.531 ± 0.038. This counts only that run, not the earlier runs, the question generation or the evaluations.
 - **What the model learns is mostly behaviour.** In run 3 the share of answered questions rose from 92% to 99.5% during training, and searches per question fell from 1.65 to 1.02. In runs 1 and 2, retrieval itself did not get better.
 - **Run 3 is not better than run 2.** Run 3 changed three things at once (retriever, semantic credit, cleaned data). The difference is -0.011 ± 0.019, which is no difference.
 - **The semantic credit changes the score, not the model.** It adds about 0.10 to both models (run 2: 0.667, run 3: 0.653 with credit).
