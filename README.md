@@ -249,6 +249,7 @@ The code in this repository is under the Apache License 2.0 (see [LICENSE](LICEN
 
 - the text of the NASA report in `data/chunks.jsonl`;
 - the questions and reference answers in `data/`, which an 8B Llama model wrote;
-- the weights of Llama 3.1 (Meta's Llama 3.1 Community License) and BGE-M3 (MIT).
+- the weights of Llama 3.1 (Meta's Llama 3.1 Community License) and BGE-M3 (MIT);
+- the parts adapted from [AutoDidact](https://github.com/dCaples/AutoDidact): `NeMo_Gym/resources_servers/mission_search/embeddings.py`, the system prompt, the tool definition and the user prompt in `scripts/convert_questions.py`, and the prompt text stored in the rows of the data files. AutoDidact's repository has no licence file (checked on 2026-12-07), so the Apache License 2.0 above does not apply to these parts.
 
 Some server files carry the NVIDIA header of the NeMo Gym scaffold they started from.
